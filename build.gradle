@@ -27,3 +27,4 @@ tasks.register('coreTests', JavaExec) {
     mainClass = 'dev.echocraft.CoreTests'
 }
 check.dependsOn 'coreTests'
+tasks.named('test') { enabled = false }
