@@ -1,0 +1,114 @@
+{
+  "hotbar_left": {
+    "subtitle": "subtitles.echocraft.hotbar_left",
+    "sounds": [
+      "echocraft:interaction/hotbar_left_1",
+      "echocraft:interaction/hotbar_left_2",
+      "echocraft:interaction/hotbar_left_3"
+    ]
+  },
+  "hotbar_right": {
+    "subtitle": "subtitles.echocraft.hotbar_right",
+    "sounds": [
+      "echocraft:interaction/hotbar_right_1",
+      "echocraft:interaction/hotbar_right_2",
+      "echocraft:interaction/hotbar_right_3"
+    ]
+  },
+  "inventory_open": {
+    "subtitle": "subtitles.echocraft.inventory_open",
+    "sounds": [
+      "echocraft:interaction/inventory_open_1",
+      "echocraft:interaction/inventory_open_2",
+      "echocraft:interaction/inventory_open_3"
+    ]
+  },
+  "inventory_close": {
+    "subtitle": "subtitles.echocraft.inventory_close",
+    "sounds": [
+      "echocraft:interaction/inventory_close_1",
+      "echocraft:interaction/inventory_close_2",
+      "echocraft:interaction/inventory_close_3"
+    ]
+  },
+  "item_drop": {
+    "subtitle": "subtitles.echocraft.item_drop",
+    "sounds": [
+      "echocraft:interaction/item_drop_1",
+      "echocraft:interaction/item_drop_2",
+      "echocraft:interaction/item_drop_3"
+    ]
+  },
+  "item_drop_stack": {
+    "subtitle": "subtitles.echocraft.item_drop_stack",
+    "sounds": [
+      "echocraft:interaction/item_drop_stack_1",
+      "echocraft:interaction/item_drop_stack_2",
+      "echocraft:interaction/item_drop_stack_3"
+    ]
+  },
+  "item_pickup": {
+    "subtitle": "subtitles.echocraft.item_pickup",
+    "sounds": [
+      "echocraft:interaction/item_pickup_1",
+      "echocraft:interaction/item_pickup_2",
+      "echocraft:interaction/item_pickup_3"
+    ]
+  },
+  "sword_hit_player": {
+    "subtitle": "subtitles.echocraft.sword_hit_player",
+    "sounds": [
+      "echocraft:combat/sword_hit_player_1",
+      "echocraft:combat/sword_hit_player_2",
+      "echocraft:combat/sword_hit_player_3"
+    ]
+  },
+  "sword_hit_mob": {
+    "subtitle": "subtitles.echocraft.sword_hit_mob",
+    "sounds": [
+      "echocraft:combat/sword_hit_mob_1",
+      "echocraft:combat/sword_hit_mob_2",
+      "echocraft:combat/sword_hit_mob_3"
+    ]
+  },
+  "axe_hit_player": {
+    "subtitle": "subtitles.echocraft.axe_hit_player",
+    "sounds": [
+      "echocraft:combat/axe_hit_player_1",
+      "echocraft:combat/axe_hit_player_2",
+      "echocraft:combat/axe_hit_player_3"
+    ]
+  },
+  "axe_hit_mob": {
+    "subtitle": "subtitles.echocraft.axe_hit_mob",
+    "sounds": [
+      "echocraft:combat/axe_hit_mob_1",
+      "echocraft:combat/axe_hit_mob_2",
+      "echocraft:combat/axe_hit_mob_3"
+    ]
+  },
+  "mace_hit_player": {
+    "subtitle": "subtitles.echocraft.mace_hit_player",
+    "sounds": [
+      "echocraft:combat/mace_hit_player_1",
+      "echocraft:combat/mace_hit_player_2",
+      "echocraft:combat/mace_hit_player_3"
+    ]
+  },
+  "mace_hit_mob": {
+    "subtitle": "subtitles.echocraft.mace_hit_mob",
+    "sounds": [
+      "echocraft:combat/mace_hit_mob_1",
+      "echocraft:combat/mace_hit_mob_2",
+      "echocraft:combat/mace_hit_mob_3"
+    ]
+  },
+  "mace_smash": {
+    "subtitle": "subtitles.echocraft.mace_smash",
+    "sounds": [
+      "echocraft:combat/mace_smash_1",
+      "echocraft:combat/mace_smash_2",
+      "echocraft:combat/mace_smash_3"
+    ]
+  }
+}

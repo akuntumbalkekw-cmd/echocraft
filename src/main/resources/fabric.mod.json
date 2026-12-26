@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "echocraft",
+  "version": "${version}",
+  "name": "EchoCraft",
+  "description": "Original client-side sound overhaul.",
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.echocraft.EchoCraft"] },
+  "mixins": ["echocraft.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

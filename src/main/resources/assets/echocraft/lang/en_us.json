@@ -1,0 +1,16 @@
+{
+  "subtitles.echocraft.hotbar_left": "Hotbar left",
+  "subtitles.echocraft.hotbar_right": "Hotbar right",
+  "subtitles.echocraft.inventory_open": "Inventory open",
+  "subtitles.echocraft.inventory_close": "Inventory close",
+  "subtitles.echocraft.item_drop": "Item drop",
+  "subtitles.echocraft.item_drop_stack": "Item drop stack",
+  "subtitles.echocraft.item_pickup": "Item pickup",
+  "subtitles.echocraft.sword_hit_player": "Sword hit player",
+  "subtitles.echocraft.sword_hit_mob": "Sword hit mob",
+  "subtitles.echocraft.axe_hit_player": "Axe hit player",
+  "subtitles.echocraft.axe_hit_mob": "Axe hit mob",
+  "subtitles.echocraft.mace_hit_player": "Mace hit player",
+  "subtitles.echocraft.mace_hit_mob": "Mace hit mob",
+  "subtitles.echocraft.mace_smash": "Mace smash"
+}
