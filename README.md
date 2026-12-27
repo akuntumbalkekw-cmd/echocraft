@@ -1,14 +1,11 @@
-# EchoCraft 0.1.0 (Tahap 1)
+# EchoCraft 0.2.0
 
 Mod suara client-side untuk Minecraft **Java** 1.21.11 (Fabric). Tidak berjalan di Bedrock.
 
-## Status
-- Sudah dites: cooldown, arah hotbar, config (`CoreTests`), dan semua file audio.
-- **Belum dikompilasi terhadap Minecraft dan belum dites di game.** Build pertama bisa gagal.
-
-## Isi Tahap 1
-Hotbar kiri/kanan, buka/tutup inventory, drop Q (satu dan satu stack), ambil item,
-hit sword/axe/mace ke player/mob, mace smash. Tiap suara punya 3 variasi.
+## Isi 0.2.0
+Suara lebih keras. Hit ke mob, player, dan entity (semua senjata/tangan), mace smash,
+hotbar, inventory, drop, ambil item, loncat, taruh dan hancurkan block, interaksi block,
+dan tutup container. Tiap suara punya 3 variasi.
 
 ## Build
 GitHub: push project ini, buka tab Actions, unduh artifact `echocraft-jar`.
@@ -36,10 +33,7 @@ File hilang atau rusak ditangani loader suara vanilla (tercatat di log); belum d
 - Server dengan combat custom mungkin tidak mengirim data damage seperti vanilla.
 - Drop dari dalam layar inventory belum didukung.
 
-## Tahap berikutnya
-2: GUI, preview, profil. 3: gerak dan elytra. 4: senjata lain. 5: blok/GUI blok.
-6: item dan ambience.
-
-## Tes manual di game
-Ganti slot (dua arah), buka/tutup inventory, Q dan Ctrl+Q, ambil item, pukul mob dan player
-dengan tiap senjata, smash dari ketinggian, ayunan meleset (harus diam), F3+T, keluar-masuk world.
+## Catatan 0.2.0
+- Armor stand, boat, minecart, end crystal: suara saat diserang (server tidak mengirim damage).
+- Suara interaksi block diputar saat klik kanan, juga kalau chest terkunci atau terhalang.
+- Belum ada: GUI, preview, profil, elytra, senjata jarak jauh, item, ambience.

@@ -1,5 +1,5 @@
 package dev.echocraft.audio;
 
 public enum SoundCategory {
-    INTERACTION, COMBAT
+    INTERACTION, COMBAT, MOVEMENT, BLOCKS
 }

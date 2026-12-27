@@ -3,6 +3,7 @@ package dev.echocraft;
 import dev.echocraft.audio.SoundKey;
 import dev.echocraft.config.ConfigManager;
 import dev.echocraft.config.EchoConfig;
+import dev.echocraft.util.BlockSounds;
 import dev.echocraft.util.HotbarDirection;
 import dev.echocraft.util.SoundCooldown;
 import java.nio.file.Files;
@@ -39,6 +40,16 @@ public final class CoreTests {
         Files.writeString(file, "{broken");
         check(ConfigManager.load(file).enabled, "broken file gives defaults");
         check(Files.exists(dir.resolve("echocraft.json.bak")), "broken file backed up");
+
+        check(BlockSounds.forBlock("chest") == SoundKey.USE_CHEST, "chest");
+        check(BlockSounds.forBlock("waxed_copper_chest") == SoundKey.USE_CHEST, "copper chest");
+        check(BlockSounds.forBlock("ender_chest") == SoundKey.USE_ENDER_CHEST, "ender chest");
+        check(BlockSounds.forBlock("chipped_anvil") == SoundKey.USE_ANVIL, "anvil");
+        check(BlockSounds.forBlock("blast_furnace") == SoundKey.USE_FURNACE, "furnace");
+        check(BlockSounds.forBlock("oak_trapdoor") == SoundKey.USE_DOOR, "trapdoor");
+        check(BlockSounds.forBlock("iron_door") == null, "iron door");
+        check(BlockSounds.forBlock("stone") == null, "stone");
+        check(BlockSounds.forBlock("bedrock") == null, "bedrock is not a bed");
 
         System.out.println(passed + " checks passed");
     }

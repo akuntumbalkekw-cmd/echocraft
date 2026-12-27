@@ -110,5 +110,149 @@
       "echocraft:combat/mace_smash_2",
       "echocraft:combat/mace_smash_3"
     ]
+  },
+  "hand_hit": {
+    "subtitle": "subtitles.echocraft.hand_hit",
+    "sounds": [
+      "echocraft:combat/hand_hit_1",
+      "echocraft:combat/hand_hit_2",
+      "echocraft:combat/hand_hit_3"
+    ]
+  },
+  "jump": {
+    "subtitle": "subtitles.echocraft.jump",
+    "sounds": [
+      "echocraft:movement/jump_1",
+      "echocraft:movement/jump_2",
+      "echocraft:movement/jump_3"
+    ]
+  },
+  "block_place": {
+    "subtitle": "subtitles.echocraft.block_place",
+    "sounds": [
+      "echocraft:block/block_place_1",
+      "echocraft:block/block_place_2",
+      "echocraft:block/block_place_3"
+    ]
+  },
+  "block_break": {
+    "subtitle": "subtitles.echocraft.block_break",
+    "sounds": [
+      "echocraft:block/block_break_1",
+      "echocraft:block/block_break_2",
+      "echocraft:block/block_break_3"
+    ]
+  },
+  "use_crafting": {
+    "subtitle": "subtitles.echocraft.use_crafting",
+    "sounds": [
+      "echocraft:block/use_crafting_1",
+      "echocraft:block/use_crafting_2",
+      "echocraft:block/use_crafting_3"
+    ]
+  },
+  "use_chest": {
+    "subtitle": "subtitles.echocraft.use_chest",
+    "sounds": [
+      "echocraft:block/use_chest_1",
+      "echocraft:block/use_chest_2",
+      "echocraft:block/use_chest_3"
+    ]
+  },
+  "use_ender_chest": {
+    "subtitle": "subtitles.echocraft.use_ender_chest",
+    "sounds": [
+      "echocraft:block/use_ender_chest_1",
+      "echocraft:block/use_ender_chest_2",
+      "echocraft:block/use_ender_chest_3"
+    ]
+  },
+  "use_barrel": {
+    "subtitle": "subtitles.echocraft.use_barrel",
+    "sounds": [
+      "echocraft:block/use_barrel_1",
+      "echocraft:block/use_barrel_2",
+      "echocraft:block/use_barrel_3"
+    ]
+  },
+  "use_shulker": {
+    "subtitle": "subtitles.echocraft.use_shulker",
+    "sounds": [
+      "echocraft:block/use_shulker_1",
+      "echocraft:block/use_shulker_2",
+      "echocraft:block/use_shulker_3"
+    ]
+  },
+  "use_anvil": {
+    "subtitle": "subtitles.echocraft.use_anvil",
+    "sounds": [
+      "echocraft:block/use_anvil_1",
+      "echocraft:block/use_anvil_2",
+      "echocraft:block/use_anvil_3"
+    ]
+  },
+  "use_enchanting": {
+    "subtitle": "subtitles.echocraft.use_enchanting",
+    "sounds": [
+      "echocraft:block/use_enchanting_1",
+      "echocraft:block/use_enchanting_2",
+      "echocraft:block/use_enchanting_3"
+    ]
+  },
+  "use_furnace": {
+    "subtitle": "subtitles.echocraft.use_furnace",
+    "sounds": [
+      "echocraft:block/use_furnace_1",
+      "echocraft:block/use_furnace_2",
+      "echocraft:block/use_furnace_3"
+    ]
+  },
+  "use_door": {
+    "subtitle": "subtitles.echocraft.use_door",
+    "sounds": [
+      "echocraft:block/use_door_1",
+      "echocraft:block/use_door_2",
+      "echocraft:block/use_door_3"
+    ]
+  },
+  "use_switch": {
+    "subtitle": "subtitles.echocraft.use_switch",
+    "sounds": [
+      "echocraft:block/use_switch_1",
+      "echocraft:block/use_switch_2",
+      "echocraft:block/use_switch_3"
+    ]
+  },
+  "use_workstation": {
+    "subtitle": "subtitles.echocraft.use_workstation",
+    "sounds": [
+      "echocraft:block/use_workstation_1",
+      "echocraft:block/use_workstation_2",
+      "echocraft:block/use_workstation_3"
+    ]
+  },
+  "use_machine": {
+    "subtitle": "subtitles.echocraft.use_machine",
+    "sounds": [
+      "echocraft:block/use_machine_1",
+      "echocraft:block/use_machine_2",
+      "echocraft:block/use_machine_3"
+    ]
+  },
+  "use_other": {
+    "subtitle": "subtitles.echocraft.use_other",
+    "sounds": [
+      "echocraft:block/use_other_1",
+      "echocraft:block/use_other_2",
+      "echocraft:block/use_other_3"
+    ]
+  },
+  "container_close": {
+    "subtitle": "subtitles.echocraft.container_close",
+    "sounds": [
+      "echocraft:block/container_close_1",
+      "echocraft:block/container_close_2",
+      "echocraft:block/container_close_3"
+    ]
   }
 }

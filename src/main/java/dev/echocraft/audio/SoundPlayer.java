@@ -7,6 +7,7 @@ import java.util.Map;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.client.resources.sounds.SoundInstance;
+import net.minecraft.core.BlockPos;
 import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
@@ -39,9 +40,17 @@ public final class SoundPlayer {
 
     /** Positional sound with vanilla distance attenuation. */
     public void playAt(SoundKey key, Entity at) {
+        playAt(key, SoundSource.PLAYERS, at.getX(), at.getY(), at.getZ());
+    }
+
+    public void playAt(SoundKey key, BlockPos pos) {
+        playAt(key, SoundSource.BLOCKS, pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5);
+    }
+
+    private void playAt(SoundKey key, SoundSource source, double x, double y, double z) {
         if (!canPlay(key)) return;
-        play(new SimpleSoundInstance(events.get(key), SoundSource.PLAYERS,
-                config.effectiveVolume(key), pitch(key), random, at.getX(), at.getY(), at.getZ()));
+        play(new SimpleSoundInstance(events.get(key), source,
+                config.effectiveVolume(key), pitch(key), random, x, y, z));
     }
 
     public void reset() { cooldown.clear(); }

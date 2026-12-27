@@ -15,7 +15,25 @@ public enum SoundKey {
     AXE_HIT_MOB(SoundCategory.COMBAT, 60),
     MACE_HIT_PLAYER(SoundCategory.COMBAT, 60),
     MACE_HIT_MOB(SoundCategory.COMBAT, 60),
-    MACE_SMASH(SoundCategory.COMBAT, 150);
+    MACE_SMASH(SoundCategory.COMBAT, 150),
+    HAND_HIT(SoundCategory.COMBAT, 60),
+    JUMP(SoundCategory.MOVEMENT, 150),
+    BLOCK_PLACE(SoundCategory.BLOCKS, 60),
+    BLOCK_BREAK(SoundCategory.BLOCKS, 60),
+    USE_CRAFTING(SoundCategory.BLOCKS, 150),
+    USE_CHEST(SoundCategory.BLOCKS, 150),
+    USE_ENDER_CHEST(SoundCategory.BLOCKS, 150),
+    USE_BARREL(SoundCategory.BLOCKS, 150),
+    USE_SHULKER(SoundCategory.BLOCKS, 150),
+    USE_ANVIL(SoundCategory.BLOCKS, 150),
+    USE_ENCHANTING(SoundCategory.BLOCKS, 150),
+    USE_FURNACE(SoundCategory.BLOCKS, 150),
+    USE_DOOR(SoundCategory.BLOCKS, 120),
+    USE_SWITCH(SoundCategory.BLOCKS, 80),
+    USE_WORKSTATION(SoundCategory.BLOCKS, 150),
+    USE_MACHINE(SoundCategory.BLOCKS, 150),
+    USE_OTHER(SoundCategory.BLOCKS, 150),
+    CONTAINER_CLOSE(SoundCategory.BLOCKS, 150);
 
     private final SoundCategory category;
     private final int defaultCooldownMs;
